@@ -1,0 +1,6 @@
+/*
+!/.gitignore
+!/README.md
+!/insta360_auto_transcode.py
+!/insta360_occlusion_cut.py
+!/media_remote_transcode.py
